@@ -1,2 +1,0 @@
-http = "https://github.com/Webassembly/wasi-http/archive/refs/tags/v0.2.0.tar.gz"
-sqlite = "../../wit"

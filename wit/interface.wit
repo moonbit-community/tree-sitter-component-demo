@@ -1,5 +1,6 @@
 package moonbit-community:tree-sitter@0.1.0;
 
 interface types {
-    
+  /// Return the syntax tree as an S-expression, or none on parse failure.
+  parse-json: func(source: string) -> option<string>;
 }
