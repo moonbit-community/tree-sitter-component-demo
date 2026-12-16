@@ -4,4 +4,5 @@ world exports {
 
 world imports {
   import types;
+  export describe: func(source: string) -> string;
 }

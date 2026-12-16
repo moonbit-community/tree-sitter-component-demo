@@ -1,2 +1,10 @@
 target/
 .mooncakes/
+_build/
+/interface/
+/world/
+/gen/ffi.mbt
+/gen/moon.pkg
+/gen/world/imports/ffi.mbt
+/gen/world/imports/top.mbt
+pkg.generated.mbti
