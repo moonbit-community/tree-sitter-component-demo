@@ -7,15 +7,14 @@ parser demo, not a strict JSON validator.
 
 ## Build and run
 
-Use MoonBit, wit-bindgen 0.64.1, Zig 0.15.2, wasm-tools, wac-cli, Wasmtime 49.0.3,
+Use MoonBit, wit-bindgen 0.64.1, Zig 0.15.2, wasm-tools 1.264.0, wac-cli 0.12.1, Wasmtime 51.0.1,
 just and diff. From the repository root, fetch the sources and reactor adapter:
 
 ```sh
 git submodule update --init tree-sitter tree-sitter-json
 mkdir -p build
-curl -fL https://github.com/bytecodealliance/wasmtime/releases/download/v49.0.3/wasi_snapshot_preview1.reactor.wasm -o build/adapter.wasm
-shasum -a 256 build/adapter.wasm
-# 79fa20ff8d49f1aba13d25af4fd616a1431028fff954b2927e55fcac4fefd6e3
+curl -fL https://github.com/bytecodealliance/wasmtime/releases/download/v51.0.1/wasi_snapshot_preview1.reactor.wasm -o build/adapter.wasm
+echo 'ac5050a0b7f9a5054805fd8a4b8a11665f8f3ada018964b838f62fdc32fa0c25  build/adapter.wasm' | shasum -a 256 -c -
 ```
 
 Check that the checksum matches, then run:
